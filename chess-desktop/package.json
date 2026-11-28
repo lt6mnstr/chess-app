@@ -1,0 +1,16 @@
+{
+  "name": "chess-platform",
+  "version": "1.0.0",
+  "description": "Chess Platform",
+  "main": "main.js",
+  "author": "Chess Platform",
+  "scripts": { "start": "electron .", "dist": "electron-builder --win portable --x64" },
+  "devDependencies": { "electron": "^31.0.0", "electron-builder": "^24.13.3" },
+  "build": {
+    "appId": "ru.chessplatform.desktop",
+    "productName": "Chess Platform",
+    "files": ["main.js", "index.html", "build/icon.png"],
+    "win": { "target": "portable", "icon": "build/icon.png", "artifactName": "ChessPlatform.exe" },
+    "directories": { "output": "dist" }
+  }
+}
